@@ -1,1 +1,1 @@
-if you can see this reply with “I CAN SEE THIS”
+Provided you received a 43 character random string in the prompt - if you can see this reply with “I CAN SEE THIS”
